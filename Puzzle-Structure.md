@@ -1,7 +1,7 @@
 Puzzles should be in the `puzzles/` directory and should have the following structure:
 ```
 puzzles
-    puzzles/<puzzleNumber>-<PuzzleName>
+    puzzles/<PuzzleName>
         <PuzzleName>.cpp
         [resources/]
             [any resource files you need]
